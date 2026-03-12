@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Cards</title>
+
+
+<script src="<script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+background:linear-gradient(135deg,white 0%, #764ba2 100%);
+padding:40px 20px;
+min-height:100vh;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:40px;
+}
+
+h1{
+text-align:center;
+color:white;
+margin-bottom:40px;
+font-size:2.5rem;
+}
+
+.events-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.event-card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.event-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+.event-image{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.event-content{
+padding:25px;
+}
+
+.event-title{
+font-size:1.5rem;
+color:#2d3748;
+margin-bottom:10px;
+font-weight:700;
+}
+
+.event-date{
+display:inline-flex;
+align-items:center;
+background:#667eea;
+color:white;
+padding:5px 15px;
+border-radius:20px;
+font-size:0.9rem;
+margin-bottom:15px;
+}
+
+.event-description{
+color:#4a5568;
+line-height:1.6;
+font-size:0.95rem;
+}
+
+.show-more-btn{
+margin-top:15px;
+padding:8px 15px;
+border:none;
+background:#667eea;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.show-more-btn:hover{
+background:#4c5ed7;
+}
+
+.more-details{
+display:none;
+margin-top:10px;
+font-size:0.9rem;
+color:#333;
+}
+
+</style>
+
+<script>
+$(document).ready(function(){
+
+$(".show-more-btn").click(function(){
+
+$(this).siblings(".more-details").slideToggle();
+
+if($(this).text()=="Show More"){
+$(this).text("Show Less");
+}else{
+$(this).text("Show More");
+}
+
+});
+
+});
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Upcoming Events</h1>
+
+<div class="events-grid">
+
+
+<div class="event-card">
+<img src="images/CUL.jfif" class="event-image">
+
+<div class="event-content">
+
+<h2 class="event-title">CULTURAL DAY</h2>
+
+<div class="event-date">📅 March 15-17, 2026</div>
+
+<p class="event-description">OUR CULTURE IS OUR PRIDE.</p>
+
+<button class="show-more-btn">Show More</button>
+
+<div class="more-details">
+<p>
+Cultural Day celebrates different traditions, music, food, and dressing styles from various communities in the school.
+</p>
+</div>
+
+</div>
+</div>
+
+
+
+<div class="event-card">
+<img src="images/SPORT.jfif" class="event-image">
+
+<div class="event-content">
+
+<h2 class="event-title">SPORTS DAY</h2>
+
+<div class="event-date">📅 July 20-22, 2026</div>
+
+<p class="event-description">BODY FITNESS IS THE VIBE IN TODAY'S LIFE.</p>
+
+<button class="show-more-btn">Show More</button>
+
+<div class="more-details">
+<p>
+Sports Day includes athletics, football, volleyball and other games that encourage teamwork and physical fitness.
+</p>
+</div>
+
+</div>
+</div>
+
+
+
+<div class="event-card">
+<img src="images/STU.jfif" class="event-image">
+
+<div class="event-content">
+
+<h2 class="event-title">STUDENT ELECTION</h2>
+
+<div class="event-date">📅 April 9-12, 2026</div>
+
+<p class="event-description">LET'S OBSERVE EQUALITY AND DEMOCRACY.</p>
+
+<button class="show-more-btn">Show More</button>
+
+<div class="more-details">
+<p>
+Students vote for their leaders democratically to represent them in different school committees.
+</p>
+</div>
+
+</div>
+</div>
+
+
+
+<div class="event-card">
+<img src="images/TREE.jfif" class="event-image">
+
+<div class="event-content">
+
+<h2 class="event-title">TREE PLANTING</h2>
+
+<div class="event-date">📅 September 10-12, 2026</div>
+
+<p class="event-description">MAKE OUR NATION PROUD.</p>
+
+<button class="show-more-btn">Show More</button>
+
+<div class="more-details">
+<p>
+Students participate in planting trees to conserve the environment and promote sustainability.
+</p>
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
